@@ -1,7 +1,10 @@
 # Assets — Zeldor
 
-Illustrations de conception : spawn et archiviste, livre `/update`, menu principal et boss des Ruines d'Émeraude.
+Maquettes SVG originales :
 
-Les visuels générés sont des maquettes artistiques, pas des captures en jeu.
+- [Identité](branding/zeldor.svg)
+- [Domaines](interfaces/claim.svg)
+- [Menu principal](interfaces/menu.svg)
+- [Journal /update](interfaces/update.svg)
 
-Les fichiers PNG originaux restent à importer dans ce dossier.
+Ces illustrations ne sont ni des captures en jeu ni des ressources copiées d'Esylda. La planche PNG générée précédemment reste à importer.
