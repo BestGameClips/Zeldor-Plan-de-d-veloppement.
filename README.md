@@ -1,5 +1,7 @@
 # ZELDOR — Plan de développement
 
+![Identité Zeldor](assets/branding/zeldor.svg)
+
 ![Minecraft Java](https://img.shields.io/badge/Minecraft_Java-26.3-347B48)
 ![Statut](https://img.shields.io/badge/Statut-Conception-D5AF60)
 
@@ -45,7 +47,51 @@ Ces volumes sont indicatifs : la stabilité prime sur la quantité.
 
 Palette émeraude, or et bois ; style médiéval fantastique. Menus d'inventaire personnalisés, BossBar, ActionBar, TAB, scoreboard contextuel, titres, sons, particules, notifications de succès et dialogues. Prévoir des options individuelles de réduction des animations et des sons.
 
+![Maquette du menu principal](assets/interfaces/menu.svg)
+
+## Domaines de Zeldor — Protection immersive
+
+![Maquette du système de domaines](assets/interfaces/claim.svg)
+
+Le joueur protège son terrain avec une **Balise de domaine**, un objet original de Zeldor. La commande /claim reste disponible comme alternative accessible ; le parcours principal passe par un objet, une prévisualisation et un menu.
+
+| Fonction | Version |
+|---|---|
+| Sélection de parcelles par blocs/chunks, contours temporaires et confirmation | 1.0 |
+| Nom du domaine, membres, rôles, invitations et transfert confirmé | 1.0 |
+| Permissions distinctes : construire, ouvrir, utiliser, récolter, accéder aux animaux | 1.0 |
+| Protection contre explosions, fluides, pistons, feu et interactions aux frontières | 1.0 |
+| Quotas, extensions, suppression confirmée et journal administratif | 1.0 |
+| Sous-zones, formes composées et profils de permissions | 1.1 |
+| Visiteurs, portail de domaine, vitrines et répertoire public facultatif | 1.2 |
+| Fusion de domaines, quartiers et colonies | 1.4 |
+
+Les formes composées doivent rester contiguës, sans chevauchement ni contournement de quotas. Prévoir un index spatial, des contrôles côté serveur et des tests de frontières. Aucun entretien obligatoire susceptible de supprimer automatiquement une construction à l'ouverture.
+
+### Parcours joueur
+1. Obtenir une balise via le tutoriel.
+2. Sélectionner la parcelle et visualiser ses limites.
+3. Vérifier la surface, le coût et les conflits.
+4. Confirmer puis inviter ses amis et régler leurs droits.
+5. Agrandir progressivement son domaine.
+
+### Inspirations et différenciation
+Les présentations publiques d'[Esylda](https://www.planetminecraft.com/server/esylda/) évoquent les maîtrises persistantes, les terrains aux formes personnalisées, les échanges sécurisés et les quêtes suivies dans le HUD. Sa [présentation française](https://serveurly.com/servers/minecraft/esylda) met en avant une protection sans commandes obligatoires. Le [wiki officiel](https://esylda.com/wiki) n'a pas pu être consulté directement : ses détails et textures ne sont donc pas vérifiés. Zeldor reprend uniquement des principes généraux, sans copier leurs textes, logos, textures ni interfaces.
+
+## Autres améliorations proposées
+
+| Système | Version cible |
+|---|---|
+| Échanges sécurisés objets/monnaie, double validation, annulation et journal | 1.0 |
+| Pierre tombale privée, récupération et expiration configurables | 1.0 |
+| Suivi de quête contextuel et désactivable | 1.0 |
+| Maîtrises persistantes liées aux activités, sans bonus excessifs | 1.1 |
+| Difficulté facultative en expédition, récompenses équilibrées | 1.2 |
+| Familiers évolutifs et cosmétiques | 2.0 |
+
 ## Journal interactif /update
+
+![Maquette du journal interactif](assets/interfaces/update.svg)
 
 Accessible via la commande, le menu principal et l'Archiviste du spawn.
 
@@ -99,6 +145,6 @@ Petits ajouts réguliers, événements hebdomadaires et saisonniers, extensions 
 
 ## Documentation et maquettes
 
-Le dossier [assets](assets/) est réservé aux illustrations de conception. Les maquettes sont des références artistiques, non des captures en jeu. Les interfaces seront adaptées aux possibilités réelles du client.
+Le dossier [assets](assets/) contient des maquettes SVG originales affichées directement dans ce README. La planche PNG photoréaliste précédemment générée reste à importer. Les maquettes sont des références artistiques, non des captures en jeu. Les interfaces seront adaptées aux possibilités réelles du client.
 
 Les nouvelles idées peuvent être discutées dans les [Issues](https://github.com/BestGameClips/Zeldor-Plan-de-d-veloppement./issues), avec une priorité, une version cible, des dépendances et des critères de validation.
